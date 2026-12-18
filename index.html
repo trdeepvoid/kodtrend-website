@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261219-intro1">
+  <link rel="stylesheet" href="styles.css?v=20261219-intro2">
 </head>
 <body>
   <div class="intro-screen" id="brand-intro" aria-label="Kodtrend açılış animasyonu">
@@ -18,6 +18,32 @@
       <source src="tasarim-referanslari/gemini_generated_video_a459c726.mp4" type="video/mp4">
     </video>
     <button class="intro-skip" id="intro-skip" type="button">Animasyonu atla <span aria-hidden="true">↗</span></button>
+    <script>
+      (function () {
+        var screen = document.getElementById('brand-intro');
+        var video = document.getElementById('intro-video');
+        var skip = document.getElementById('intro-skip');
+        if (!screen) return;
+        var finished = false;
+        function finishIntro() {
+          if (finished) return;
+          finished = true;
+          screen.classList.add('is-leaving');
+          document.body.classList.remove('intro-active');
+          if (video) { video.pause(); }
+          window.setTimeout(function () { if (screen.parentNode) screen.parentNode.removeChild(screen); }, 700);
+        }
+        if (skip) skip.addEventListener('click', finishIntro);
+        if (video) {
+          video.addEventListener('ended', finishIntro);
+          video.addEventListener('error', finishIntro);
+          var play = video.play();
+          if (play && play.catch) play.catch(function () { /* keep skip available; fallback below */ });
+        }
+        document.body.classList.add('intro-active');
+        window.setTimeout(finishIntro, 12000);
+      }());
+    </script>
   </div>
   <div class="announcement"><span class="announcement-dot"></span> Fikirleri dijitalde değere dönüştürüyoruz <span class="announcement-line"></span><a href="#hizmetler">Neler yaptığımıza göz atın ↗</a></div>
   <header class="site-header">
