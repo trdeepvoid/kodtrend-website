@@ -9,3 +9,6 @@
 .footer-phone{color:var(--gold2);font-size:10px}
 @media(max-width:640px){.whatsapp-float{right:14px;bottom:14px;padding:8px 12px 8px 8px}.whatsapp-mark{width:27px;height:27px}.site-footer{padding-bottom:78px}.footer-phone{width:100%}}
 @media(prefers-reduced-motion:reduce){.whatsapp-float{transition:none}}
+
+/* Compact header for narrow phones (e.g. 360px screens) */
+@media(max-width:420px){.header-cta{display:none}.brand{font-size:17px;gap:9px}.brand-symbol{transform:scale(.92) skew(-18deg)}}
