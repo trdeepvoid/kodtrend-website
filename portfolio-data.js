@@ -6,7 +6,7 @@ window.KodtrendPortfolio = [
     filter: "marka",
     service: "Protez tırnak · Güzellik",
     description: "Güzellik markası için zarif, modern ve premium dijital marka deneyimi.",
-    image: "assets/portfolio-ella-noa.svg",
+    image: "1797644541967.jpg",
     date: "2026-12-19",
     featured: true,
     presentation: true,
@@ -19,7 +19,7 @@ window.KodtrendPortfolio = [
     filter: "web",
     service: "Yangın söndürme ekipmanları",
     description: "Teknik güveni ve ürün uzmanlığını öne çıkaran kurumsal dijital vitrin.",
-    image: "assets/portfolio-ngs-mekanik.svg",
+    image: "1797644544948.jpg",
     date: "2026-12-19",
     featured: true,
     presentation: true,
@@ -32,23 +32,11 @@ window.KodtrendPortfolio = [
     filter: "kreatif",
     service: "Müzik · Sanatçı · Marka",
     description: "Müzik markası için güçlü görsel dil ve dijital iletişim konsepti.",
-    image: "assets/portfolio-boss-universal.svg",
+    image: "1797644546591.jpg",
     date: "2026-12-19",
     featured: true,
     presentation: true,
     concept: false
-  },
-  {
-    id: "mira-pr-studio",
-    title: "MIRA PR STUDIO",
-    category: "PR & İletişim",
-    filter: "kreatif",
-    service: "Halkla ilişkiler · Marka iletişimi",
-    description: "Portfolyo sunumunu zenginleştirmek için hazırlanmış örnek PR marka çalışması.",
-    image: "assets/portfolio-mira-pr.svg",
-    date: "2026-12-19",
-    featured: false,
-    concept: true
   }
 ];
 
