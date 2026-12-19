@@ -120,3 +120,8 @@ body.intro-active{overflow:hidden}
 .project-form-actions button{border:0;cursor:pointer}
 #project-form-status{font-size:10px;line-height:1.5;color:#287b68;max-width:330px}
 @media(max-width:600px){.project-dialog-head{padding:22px 20px 18px}.project-dialog-head h2{font-size:24px}.project-form{padding:18px 20px 22px;max-height:calc(90vh - 130px)}.project-fields{grid-template-columns:1fr;gap:12px}.project-fields .field-wide{grid-column:auto}.project-fields input,.project-fields select,.project-fields textarea{font-size:16px}.project-form-actions{align-items:flex-start;flex-direction:column}}
+
+@media(max-width:700px){
+ .hero h1.hero-title .hero-title-line{display:flex}
+ .hero h1.hero-title .hero-title-line>span{display:inline-block}
+}
