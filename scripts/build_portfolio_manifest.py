@@ -43,6 +43,7 @@ def details(path: Path):
         "description": "Kodtrend portfolyosuna yeni eklenen çalışma.",
         "image": path.relative_to(ROOT).as_posix(),
         "date": date,
+        "uploaded_at": stamp,
         "featured": True,
         "concept": False
     }
@@ -52,7 +53,7 @@ if UPLOAD_DIR.exists():
     for path in UPLOAD_DIR.iterdir():
         if path.is_file() and path.suffix.lower() in ALLOWED:
             items.append(details(path))
-items.sort(key=lambda item: item["date"], reverse=True)
+items.sort(key=lambda item: (item["uploaded_at"], item["id"]), reverse=True)
 (ROOT / "portfolio-uploads.json").write_text(
     json.dumps(items, ensure_ascii=False, indent=2) + "\n",
     encoding="utf-8"
