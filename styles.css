@@ -47,7 +47,7 @@ body.intro-active{overflow:hidden}
 .brand-logo{width:100%;height:100%;object-fit:contain;object-position:left center}
 .hero{padding:34px 0 24px;min-height:0}
 .hero-grid{gap:20px}
-.hero h1.hero-title{display:flex;flex-direction:column;gap:1px;margin:13px 0 17px;font-size:clamp(35px,4.25vw,57px);line-height:1.04;letter-spacing:-.055em;max-width:610px}
+.hero h1.hero-title{display:flex;flex-direction:column;gap:1px;margin:13px 0 17px;font-size:clamp(35px,4.1vw,48px);line-height:1.04;letter-spacing:-.055em;max-width:610px}
 .hero-title-line{display:flex;align-items:baseline;gap:15px;white-space:nowrap}
 .hero-title-line-one{padding-left:2px}
 .hero-title-line-two{gap:12px;padding-left:12px}
@@ -94,9 +94,9 @@ body.intro-active{overflow:hidden}
  .code-rain span{font-size:7px;letter-spacing:2px}
 }
 @media(max-width:370px){
- .hero h1.hero-title{font-size:31px}
+ .hero h1.hero-title{font-size:26.5px}
  .hero-title-line-two{gap:5px}
- .hero-title .tilt-rest{font-size:.62em}
+ .hero-title .tilt-rest{font-size:.58em}
 }
 @media(prefers-reduced-motion:reduce){.code-rain span{animation:none;top:10%;opacity:.25}}
 
