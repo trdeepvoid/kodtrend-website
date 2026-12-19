@@ -35,6 +35,7 @@ window.KodtrendPortfolio = [
     image: "assets/portfolio-boss-universal.svg",
     date: "2026-12-19",
     featured: true,
+    presentation: true,
     concept: false
   },
   {
