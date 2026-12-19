@@ -333,3 +333,6 @@ body{background:#061329;color:#eef3fb}
  .nav-dropdown-menu{position:static;min-width:0;margin-top:8px;padding:5px 0 0 12px;border:0;border-radius:0;box-shadow:none;background:transparent}
  .nav-dropdown-menu a{display:block;padding:10px 8px;color:#b8c8dc;border-top:1px solid rgba(140,180,220,.1)}
 }
+
+/* Brand mark: preserve the full logo without cropping. */
+.brand-logo{object-fit:contain!important;object-position:left center!important}
