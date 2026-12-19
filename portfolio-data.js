@@ -22,6 +22,7 @@ window.KodtrendPortfolio = [
     image: "assets/portfolio-ngs-mekanik.svg",
     date: "2026-12-19",
     featured: true,
+    presentation: true,
     concept: false
   },
   {
