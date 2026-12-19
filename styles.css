@@ -12,3 +12,38 @@
 
 /* Compact header for narrow phones (e.g. 360px screens) */
 @media(max-width:420px){.header-cta{display:none}.brand{font-size:17px;gap:9px}.brand-symbol{transform:scale(.92) skew(-18deg)}}
+
+
+/* Typography system refinement — stronger hierarchy, cleaner rhythm */
+:root{
+  --heading-shadow: 0 2px 0 rgba(0,0,0,.72), 0 5px 18px rgba(0,0,0,.42), 0 0 24px rgba(231,185,78,.08);
+  --body-leading: 1.78;
+}
+body{font-family:'DM Sans',sans-serif;font-size:14px;line-height:var(--body-leading);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,.brand,.price strong,.core-k,.about-glyph,.process-grid>div>span{
+  font-family:'Manrope',sans-serif;
+  font-feature-settings:"ss01" on;
+}
+h1,h2{font-weight:800;line-height:1.13;letter-spacing:-.045em;text-shadow:var(--heading-shadow);text-wrap:balance}
+h1 em,h2 em{font-weight:800;text-shadow:0 2px 0 rgba(0,0,0,.75),0 4px 16px rgba(0,0,0,.55),0 0 26px rgba(231,185,78,.16)}
+h3{font-weight:800;letter-spacing:-.025em;line-height:1.3;text-shadow:0 2px 9px rgba(0,0,0,.35)}
+p{line-height:var(--body-leading)}
+.eyebrow{font-weight:800;letter-spacing:2px;line-height:1.5;text-shadow:0 1px 8px rgba(231,185,78,.14)}
+.hero-copy h1{max-width:690px}
+.hero-lead,.section-heading>p,.campaign-top>p,.about-copy p,.contact-section>div>p{font-weight:500;letter-spacing:.005em}
+.section-heading h2,.campaign-top h2,.about-copy h2,.process-section h2,.contact-section h2{font-weight:800;line-height:1.16;letter-spacing:-.045em}
+.service-card h3,.price-card h3,.process-grid h3{font-weight:800;letter-spacing:-.035em}
+.service-card p,.price-desc,.price-card li,.process-grid p{font-weight:500;line-height:1.75}
+.price strong{font-weight:800;letter-spacing:-.055em;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.price-label,.service-no,.hero-bottom,.art-tag,.about-caption{font-weight:800}
+.service-tags span{font-weight:700;letter-spacing:.02em}
+.btn,.header-cta,.price-link,.service-open,.text-link{font-weight:800;letter-spacing:.005em}
+.trust-strip strong{font-weight:800}
+.site-footer{line-height:1.6}
+@media(max-width:640px){
+  h1{font-size:clamp(40px,11.5vw,46px);line-height:1.12;letter-spacing:-.05em}
+  .section-heading h2,.campaign-top h2,.about-copy h2,.process-section h2,.contact-section h2{font-size:clamp(31px,8.8vw,36px);line-height:1.17;letter-spacing:-.045em}
+  .hero-lead{line-height:1.75}
+  .eyebrow{letter-spacing:1.45px}
+  .service-card h3,.price-card h3,.process-grid h3{font-size:16px}
+}
