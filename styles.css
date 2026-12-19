@@ -257,3 +257,44 @@ body.kt-reference{background:#041126;color:#f6f7fb;font-family:"DM Sans",sans-se
 @media(max-width:1050px){.kt-brand{width:190px}.kt-main-nav{gap:12px}.kt-work-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.kt-work-intro{grid-column:1/-1}.kt-support{grid-column:3;grid-row:2}.kt-quick{grid-template-columns:repeat(6,minmax(0,1fr))}.kt-quick-intro{grid-column:1/-1;border:0;border-bottom:1px solid #53617b;padding:0 0 12px;margin-bottom:8px}.kt-quick-intro>a{bottom:12px}}
 @media(max-width:700px){.kt-brand{width:158px;height:52px}.kt-main-nav{gap:0}.kt-main-nav .kt-nav-cta{display:flex;justify-content:center}.kt-hero-copy h1{font-style:italic}.kt-quick{grid-template-columns:repeat(3,minmax(0,1fr))}.kt-quick-item{border-right:1px solid #3c506a}.kt-quick-item:nth-child(4),.kt-quick-item:nth-child(7){border-right:0}.kt-quick-item:nth-child(n+5){border-top:1px solid #3c506a}.kt-work-grid{grid-template-columns:repeat(2,minmax(0,1fr));padding-bottom:28px}.kt-work-dots{left:calc(50% - 18px)}.kt-support{grid-column:1/-1;grid-row:auto}.kt-footer-brand{width:150px;height:48px}.kt-footer-main{align-items:center}.kt-socials{margin-left:auto}.kt-footer-main nav{order:3}.kt-footer-bottom{font-size:9px}}
 @media(max-width:390px){.kt-quick-item b{font-size:9px}.kt-socials{gap:7px}.kt-socials a{width:25px;height:25px}}
+
+
+/* SEO landing pages and editorial hub */
+.seo-page{min-height:100vh;background:#061326;color:#f4f6fb;font-family:"DM Sans",sans-serif}
+.seo-page a{color:inherit;text-decoration:none}
+.seo-page .seo-wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+.seo-page .seo-hero{padding:76px 0 58px;background:radial-gradient(ellipse at 82% 30%,#173b5c 0,transparent 42%),linear-gradient(135deg,#061326,#091b32 65%,#0b2039);border-bottom:1px solid #24415f;position:relative;overflow:hidden}
+.seo-page .seo-kicker{font-size:10px;letter-spacing:.2em;color:#e2bd79;font-weight:700;text-transform:uppercase}
+.seo-page .seo-hero h1{font:800 clamp(38px,6vw,68px)/1.08 "Manrope",sans-serif;letter-spacing:-.055em;max-width:850px;margin:18px 0 20px}
+.seo-page .seo-hero h1 em{font-style:normal;color:#e4bd77}
+.seo-page .seo-lead{max-width:720px;color:#bdc9d9;font-size:16px;line-height:1.8}
+.seo-page .seo-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.seo-page .seo-btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:30px;background:linear-gradient(120deg,#f8dda0,#c99a51);color:#081426;font-weight:800;font-size:12px}
+.seo-page .seo-btn.secondary{border:1px solid #667b96;background:transparent;color:#f1d49b}
+.seo-page .seo-content{padding:54px 0 78px}
+.seo-page .seo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:28px 0}
+.seo-page .seo-card{border:1px solid #2b4968;border-radius:16px;padding:22px;background:linear-gradient(145deg,#102744,#09182c)}
+.seo-page .seo-card small{color:#e4bd77;letter-spacing:.13em;font-size:9px;font-weight:700}
+.seo-page .seo-card h2,.seo-page .seo-card h3{font:700 18px/1.35 "Manrope";margin:12px 0 9px}
+.seo-page .seo-card p,.seo-page .seo-copy p,.seo-page .seo-copy li{color:#c0ccdc;font-size:14px;line-height:1.85}
+.seo-page .seo-copy{max-width:850px}
+.seo-page .seo-copy h2{font:700 27px "Manrope";margin:34px 0 12px;color:#f5f7fb}
+.seo-page .seo-copy h3{font:700 18px "Manrope";margin:24px 0 8px;color:#f1d49b}
+.seo-page .seo-copy ul{padding-left:22px}
+.seo-page .seo-callout{border-left:2px solid #d9ad65;background:#ffffff08;padding:18px 22px;margin:28px 0;color:#d6dfeb;line-height:1.8}
+.seo-page .seo-faq details{border-bottom:1px solid #2c4663;padding:17px 0}
+.seo-page .seo-faq summary{cursor:pointer;font-weight:700;color:#f2d69f}
+.seo-page .seo-faq p{color:#bfcbdb;line-height:1.8;font-size:13px}
+.seo-page .seo-breadcrumb{font-size:10px;color:#9fb0c5;letter-spacing:.08em;margin-bottom:20px}
+.seo-page .seo-breadcrumb a{color:#e4bd77}
+.seo-page .seo-article-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.seo-page .seo-article-list a{display:block;border:1px solid #2c4967;border-radius:15px;padding:22px;background:#0b1d33;transition:transform .2s,border-color .2s}
+.seo-page .seo-article-list a:hover{transform:translateY(-3px);border-color:#d9ad65}
+.seo-page .seo-article-list small{color:#e2bd79;font-size:9px;letter-spacing:.14em}
+.seo-page .seo-article-list h2{font:700 19px/1.35 "Manrope";margin:10px 0}
+.seo-page .seo-article-list p{font-size:13px;line-height:1.7;color:#b9c6d7}
+.seo-page .seo-related{margin-top:44px;padding-top:26px;border-top:1px solid #2b4663}
+.seo-page .seo-related a{color:#e6c17f;text-decoration:underline;text-underline-offset:4px}
+.seo-page .seo-footer{background:#030d1c;border-top:1px solid #29425f;padding:25px 0;color:#98a9bf;font-size:11px}
+.seo-page .seo-footer .seo-wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:700px){.seo-page .seo-wrap{width:calc(100% - 34px)}.seo-page .seo-hero{padding:48px 0 38px}.seo-page .seo-lead{font-size:14px}.seo-page .seo-content{padding:36px 0 54px}.seo-page .seo-grid{grid-template-columns:1fr;gap:12px}.seo-page .seo-article-list{grid-template-columns:1fr}.seo-page .seo-card{padding:18px}.seo-page .seo-copy h2{font-size:23px}}
