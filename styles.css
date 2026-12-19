@@ -61,3 +61,20 @@
 .about-glyph,.about-caption{display:none}
 .campaign-section{background-image:linear-gradient(180deg,rgba(8,9,11,.94),rgba(8,9,11,.96)),url("1797698754366.jpg");background-size:cover;background-position:center}
 @media(max-width:640px){.service-card-image{width:calc(100% + 46px);margin:-18px -23px 17px;height:145px}.service-card .service-no{top:175px}.hero-art{background-position:center;background-size:cover}.about-visual{height:260px}}
+
+/* Controlled image sizing: prevent uploaded artwork from expanding page layouts */
+.inner-hero-visual{display:block;width:100%;height:clamp(145px,19vw,220px);max-height:220px;margin:28px 0 0;overflow:hidden;position:relative;border:1px solid rgba(231,185,78,.18);background:#101216}
+.inner-hero-visual img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:cover;object-position:center 48%}
+.service-card-image{width:100%;height:94px;max-height:94px;object-fit:cover;margin:0 0 16px;border:0;opacity:.82}
+.service-card{padding-top:22px}
+.service-card .service-no{top:25px;right:22px;background:rgba(8,9,11,.78);padding:5px 7px}
+.about-visual{height:330px;max-height:330px}
+.about-feature-image{width:100%;height:100%;object-fit:cover;object-position:center;opacity:.72}
+.hero-art{background-image:linear-gradient(90deg,rgba(8,9,11,.60),rgba(8,9,11,.28)),url("1797706991242.jpg");background-size:contain;background-repeat:no-repeat;background-position:center}
+@media(max-width:640px){
+ .inner-hero-visual{height:132px;max-height:132px;margin-top:20px}
+ .service-card-image{height:118px;max-height:118px;margin-bottom:14px}
+ .service-card .service-no{top:27px}
+ .about-visual{height:230px;max-height:230px}
+ .hero-art{background-size:contain;background-position:center}
+}
