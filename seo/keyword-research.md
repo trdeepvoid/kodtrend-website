@@ -1,68 +1,122 @@
-# KODTREND SEO Anahtar Kelime Araştırması — İlk Çalışma Dosyası
+# KODTREND SEO Anahtar Kelime Araştırması — Çalışma Dosyası
 
 **Pazar:** Türkiye  
 **Dil:** Türkçe  
-**Durum:** Ön araştırma / tohum kelime havuzu. Aşağıdaki kelimeler için aylık arama hacmi, SEO zorluğu veya TBM değeri doğrulanmış değildir. Bu metrikler Google Ads Keyword Planner'dan Türkiye + Türkçe hedeflemesiyle alınacak ve ayrı sütunlarda kaydedilecektir.
+**Durum:** Genişletilmiş tohum havuzu / veri doğrulaması bekliyor. Aylık arama hacmi, SEO zorluğu ve TBM değerleri doğrulanmış değildir. Gerçek metrikler Google Ads Keyword Planner ve organik arama sonuçları incelenerek eklenecektir.
 
-## Araştırma yaklaşımı
+## Stratejik hedef
 
-Öncelik yalnızca yüksek arama hacmi değildir. Her kelime; (1) hizmetle alaka, (2) ticari/işlemsel arama niyeti, (3) tahmini rekabet, (4) KODTREND'in hizmeti gerçekten sunabilmesi ve (5) dönüşüm ihtimaliyle değerlendirilecektir. Aynı arama niyetini hedefleyen birden fazla sayfa açıp birbirleriyle yarışmaları (keyword cannibalization) önlenecektir.
+Organik trafiği yalnızca artırmak değil, KODTREND'in hizmetleriyle eşleşen aramalardan nitelikli teklif talepleri kazanmaktır. Bu nedenle kelimeler arama niyeti, hizmet uyumu, ticari değer ve içerik üretim maliyetine göre ele alınır.
 
-## Öncelikli hizmet kümeleri
+**Önemli:** “Ücretsiz web sitesi” ve “bedava site” aramaları yüksek ziyaretçi potansiyeli taşıyabilir; ancak bu ziyaretçilerin önemli bölümü ücretsiz site kurma araçlarını arıyor olabilir. Bu kelimeler doğrudan ücretli hizmet sayfasına zorlanmayacak; dürüst karşılaştırma ve kampanya koşullarını açıklayan içeriklerle ele alınacaktır. Gerçekte sunulmayan bir ücretsiz hizmet veya süresiz ücretsiz domain vaadi verilmeyecektir.
 
-| Küme | Tohum anahtar kelimeler | Arama niyeti | Hedef URL |
+## 1. Ana hizmet kümeleri ve hedef sayfalar
+
+| Küme | Anahtar kelime havuzu | Niyet | Hedef |
 |---|---|---|---|
-| Web tasarım | web tasarım, web tasarım ajansı, kurumsal web tasarım, web sitesi yaptırma, web tasarım fiyatları | Ticari / işlem | /web-cozumleri.html |
-| Yerel web tasarım | İstanbul web tasarım, İstanbul web tasarım ajansı, yakın web tasarım firması | Yerel / ticari | /web-cozumleri.html (yerel içerik doğrulanırsa) |
-| Özel yazılım | özel yazılım, özel yazılım firması, yazılım geliştirme, işletmeye özel yazılım | Ticari | /yazilim-uygulama.html |
-| Yapay zekâ ve otomasyon | yapay zekâ otomasyon, iş süreçleri otomasyonu, işletme otomasyonu, AI otomasyon | Ticari / bilgi | /yapay-zeka-otomasyon.html |
-| Dijital pazarlama ve SEO | dijital pazarlama ajansı, SEO hizmeti, SEO danışmanlığı, web sitesi SEO çalışması | Ticari | /dijital-pazarlama.html |
-| İşletme sistemleri | CRM yazılımı, işletme yönetim sistemi, müşteri takip programı, iş takip yazılımı | Ticari | /isletme-sistemleri.html |
-| API ve entegrasyon | API entegrasyonu, yazılım entegrasyonu, e-ticaret entegrasyonu | Ticari | /api-entegrasyon.html |
-| Marka / genel çözüm | dijital dönüşüm, dijital çözüm ajansı, teknoloji ajansı | Bilgi / ticari | /cozumler.html |
+| Web tasarım | web tasarım, web tasarım ajansı, kurumsal web tasarım, web sitesi yaptırma, profesyonel web sitesi, mobil uyumlu web sitesi | Ticari / işlem | /web-cozumleri.html |
+| Fiyat ve teklif | web tasarım fiyatları, web sitesi fiyatları, web sitesi yaptırma fiyatı, uygun fiyatlı web tasarım, ekonomik web tasarım | Ticari / işlem | Hizmet sayfası + fiyat rehberi blogu |
+| Ücretsiz / kampanya | ücretsiz web sitesi, bedava site, ücretsiz internet sitesi kurma, domain hediyeli web sitesi, ücretsiz domain kampanyası, web sitesi kampanyası | Bilgi / karşılaştırma / ticari | Kampanya sayfası ve karşılaştırma blogları |
+| Yerel web tasarım | İstanbul web tasarım, İstanbul web tasarım ajansı, İstanbul web tasarım fiyatları, Türkiye web tasarım firması | Yerel / ticari | /web-cozumleri.html; şehir sayfaları yalnızca özgün yerel değer sunulursa |
+| Özel yazılım | özel yazılım, özel yazılım firması, yazılım geliştirme, işletmeye özel yazılım, web tabanlı yazılım | Ticari | /yazilim-uygulama.html |
+| Yapay zekâ ve otomasyon | yapay zekâ otomasyon, AI otomasyon, iş süreçleri otomasyonu, işletme otomasyonu, yapay zekâ iş çözümleri | Ticari / bilgi | /yapay-zeka-otomasyon.html |
+| Dijital pazarlama ve SEO | dijital pazarlama ajansı, SEO hizmeti, SEO danışmanlığı, web sitesi SEO çalışması, Google'da üst sıralara çıkma | Ticari / bilgi | /dijital-pazarlama.html |
+| İşletme sistemleri | CRM yazılımı, müşteri takip programı, işletme yönetim sistemi, iş takip yazılımı, müşteri ilişkileri yönetimi | Ticari | /isletme-sistemleri.html |
+| API ve entegrasyon | API entegrasyonu, yazılım entegrasyonu, e-ticaret entegrasyonu, sistem entegrasyonu | Ticari | /api-entegrasyon.html |
+| Marka / genel çözüm | dijital dönüşüm, dijital çözüm ajansı, teknoloji ajansı, işletmelere dijital çözümler | Bilgi / ticari | /cozumler.html |
 
-## Blog konu kümeleri — ilk yayın sırası
+## 2. Önceliklendirme
 
-Her yazı tek bir ana arama niyetini hedeflemeli; ilgili hizmet sayfasına doğal iç bağlantı vermelidir.
+### A — Önce araştırılacak, yüksek ticari niyet
+- web tasarım ajansı
+- web sitesi yaptırma
+- kurumsal web tasarım
+- web tasarım fiyatları
+- özel yazılım firması
+- yapay zekâ otomasyon
+- dijital pazarlama ajansı
+- SEO hizmeti
 
-1. Web Sitesi Yaptırma Rehberi: İşletmeler Nelere Dikkat Etmeli? — web sitesi yaptırma
-2. Web Tasarım Fiyatları Neye Göre Değişir? — web tasarım fiyatları
-3. Kurumsal Web Sitesinde Olması Gereken 10 Özellik — kurumsal web sitesi
-4. Ücretsiz Web Sitesi ile Profesyonel Web Sitesi Arasındaki Farklar — ücretsiz web sitesi
-5. Web Sitesi Google'da Nasıl Üst Sıralara Çıkar? — web sitesi Google sıralaması
-6. SEO Nedir? Küçük İşletmeler İçin Uygulanabilir Rehber — SEO nedir
-7. Özel Yazılım mı Hazır Yazılım mı? İşletmeniz İçin Karşılaştırma — özel yazılım
-8. İşletmeler İçin Yapay Zekâ Otomasyonu: Nereden Başlanmalı? — yapay zekâ otomasyon
-9. Tekrarlayan İşleri Otomatikleştirmenin İşletmelere Faydaları — iş süreçleri otomasyonu
-10. CRM Nedir? Küçük ve Orta Ölçekli İşletmeler Nasıl Yararlanır? — CRM nedir
-11. API Entegrasyonu Nedir, İşletmelere Ne Kazandırır? — API entegrasyonu
-12. Dijital Pazarlama Ajansı Seçerken Nelere Bakılmalı? — dijital pazarlama ajansı
+### B — Kampanya ve fiyat odaklı müşteri kazanımı
+- uygun fiyatlı web tasarım
+- ekonomik web sitesi
+- web sitesi kampanyası
+- domain hediyeli web sitesi
+- ücretsiz web sitesi
+- bedava site
+- ücretsiz internet sitesi kurma
 
-## Ölçüm tablosu — Keyword Planner verileri geldikçe doldurulacak
+Bu grupta “ücretsiz/bedava” kelimeleri ayrı niyet olarak analiz edilecek. Ücretsiz site oluşturucu arayan kullanıcıyla profesyonel hizmet satın almak isteyen kullanıcı aynı kabul edilmeyecek.
 
-| Anahtar kelime | Ülke / dil | Aylık arama | Reklam rekabeti | Üst sayfa TBM | SEO zorluğu | Niyet | Öncelik |
-|---|---|---:|---|---:|---|---|---|
-| web tasarım ajansı | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Araştırılacak | Ticari | Yüksek |
-| kurumsal web tasarım | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Araştırılacak | Ticari | Yüksek |
-| web sitesi yaptırma | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Araştırılacak | İşlemsel | Yüksek |
-| web tasarım fiyatları | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Araştırılacak | Ticari | Yüksek |
-| özel yazılım firması | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Araştırılacak | Ticari | Yüksek |
-| yapay zekâ otomasyon | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Araştırılacak | Ticari | Yüksek |
-| dijital pazarlama ajansı | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Araştırılacak | Ticari | Orta-yüksek |
-| CRM yazılımı | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Araştırılacak | Ticari | Orta-yüksek |
+### C — Uzun kuyruklu, bilgilendirici aramalar
+- web sitesi yaptırırken nelere dikkat edilmeli
+- web tasarım fiyatları neye göre belirlenir
+- domain ve hosting arasındaki fark
+- kurumsal web sitesinde olması gerekenler
+- web sitesi Google'da nasıl yükselir
+- küçük işletmeler için SEO
+- özel yazılım mı hazır yazılım mı
+- işletmelerde yapay zekâ otomasyonu örnekleri
 
-## Veri toplama ve karar kuralları
+## 3. Blog konu kümeleri — önerilen yayın sırası
 
-1. Google Ads Keyword Planner'da konum Türkiye, dil Türkçe, ağ Google olarak ayarlanır.
-2. Yukarıdaki tohum kelimeler ve www.kodtrend.com.tr alan adıyla "Yeni anahtar kelimeler keşfet" çalıştırılır.
-3. Dışa aktarılan CSV'de aylık aramalar, 12 aylık eğilim, reklam rekabeti ve üst sayfa teklif aralıkları korunur.
-4. SEO zorluğu için ayrıca organik SERP ilk 10 sonucu; içerik türü, alan adı otoritesi, yerel sonuç/harita varlığı ve sayfa kalitesi açısından incelenir. Reklam rekabeti SEO zorluğu olarak kullanılmaz.
-5. Search Console veri toplamaya başladığında gerçek sorgular, gösterimler, tıklamalar, TO ve ortalama konumla plan güncellenir.
-6. Ana hizmet kelimeleri hizmet sayfalarında; soru ve rehber niyetli uzun kuyruklu kelimeler bloglarda hedeflenir. Bloglar anahtar kelime doldurmak yerine soruyu kapsamlı ve özgün biçimde yanıtlar.
+Her içerik tek bir ana arama niyetini hedefler, okuyucuya gerçek bir cevap verir ve ilgili hizmet sayfasına doğal bağlantı sunar. Aynı kelimeyi hedefleyen birden fazla yazı açılmaz.
 
-## Henüz doğrulanmayanlar
+| Sıra | Blog başlığı | Ana hedef kelime | Bağlantı hedefi |
+|---:|---|---|---|
+| 1 | Web Sitesi Yaptırma Rehberi: İşletmeler Nelere Dikkat Etmeli? | web sitesi yaptırma | /web-cozumleri.html |
+| 2 | Web Tasarım Fiyatları Neye Göre Değişir? | web tasarım fiyatları | /web-cozumleri.html |
+| 3 | Ücretsiz Web Sitesi mi Profesyonel Web Sitesi mi? Avantajlar ve Sınırlar | ücretsiz web sitesi | /web-cozumleri.html |
+| 4 | Domain Hediyeli Web Sitesi Kampanyalarında Nelere Dikkat Edilmeli? | domain hediyeli web sitesi | Kampanya sayfası |
+| 5 | Kurumsal Web Sitesinde Olması Gereken 10 Özellik | kurumsal web sitesi | /web-cozumleri.html |
+| 6 | Web Sitesi Google'da Nasıl Üst Sıralara Çıkar? | web sitesi Google sıralaması | /dijital-pazarlama.html |
+| 7 | SEO Nedir? Küçük İşletmeler İçin Uygulanabilir Rehber | SEO nedir | /dijital-pazarlama.html |
+| 8 | Özel Yazılım mı Hazır Yazılım mı? İşletmeniz İçin Karşılaştırma | özel yazılım | /yazilim-uygulama.html |
+| 9 | İşletmeler İçin Yapay Zekâ Otomasyonu: Nereden Başlanmalı? | yapay zekâ otomasyon | /yapay-zeka-otomasyon.html |
+| 10 | Tekrarlayan İşleri Otomatikleştirmenin İşletmelere Faydaları | iş süreçleri otomasyonu | /yapay-zeka-otomasyon.html |
+| 11 | CRM Nedir? Küçük ve Orta Ölçekli İşletmeler Nasıl Yararlanır? | CRM nedir | /isletme-sistemleri.html |
+| 12 | API Entegrasyonu Nedir, İşletmelere Ne Kazandırır? | API entegrasyonu | /api-entegrasyon.html |
+| 13 | Dijital Pazarlama Ajansı Seçerken Nelere Bakılmalı? | dijital pazarlama ajansı | /dijital-pazarlama.html |
 
-- Hiçbir aylık arama hacmi veya SEO zorluğu burada tahmin edilip gerçek veri gibi sunulmamıştır.
-- Google Ads Keyword Planner hesabından dışa aktarılmış veri henüz eklenmemiştir.
-- Search Console mülk verileri henüz incelenmemiştir.
-- Yerel İstanbul hedeflemesi, KODTREND'in fiilî hizmet bölgesi ve operasyon kapasitesi doğrulandıktan sonra genişletilecektir.
+## 4. Ölçüm tablosu — gerçek verilerle doldurulacak
+
+| Anahtar kelime | Ülke / dil | Aylık arama | 12 aylık eğilim | Reklam rekabeti | Üst sayfa TBM | Organik zorluk | Niyet |
+|---|---|---:|---|---|---:|---|---|
+| web tasarım ajansı | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Bekliyor | SERP incelenecek | Ticari |
+| web sitesi yaptırma | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Bekliyor | SERP incelenecek | İşlemsel |
+| kurumsal web tasarım | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Bekliyor | SERP incelenecek | Ticari |
+| web tasarım fiyatları | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Bekliyor | SERP incelenecek | Ticari |
+| ücretsiz web sitesi | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Bekliyor | SERP incelenecek | Bilgi / karşılaştırma |
+| bedava site | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Bekliyor | SERP incelenecek | Bilgi |
+| domain hediyeli web sitesi | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Bekliyor | SERP incelenecek | Ticari / kampanya |
+| uygun fiyatlı web tasarım | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Bekliyor | SERP incelenecek | Ticari |
+| özel yazılım firması | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Bekliyor | SERP incelenecek | Ticari |
+| yapay zekâ otomasyon | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Bekliyor | SERP incelenecek | Ticari |
+| dijital pazarlama ajansı | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Bekliyor | SERP incelenecek | Ticari |
+| CRM yazılımı | Türkiye / Türkçe | Bekliyor | Bekliyor | Bekliyor | Bekliyor | SERP incelenecek | Ticari |
+
+## 5. Veri toplama yöntemi
+
+1. Google Ads Keyword Planner'da konum Türkiye, dil Türkçe ve ağ Google seçilir.
+2. Tohum kelimeler toplu girilir; ayrıca KODTREND alan adıyla yeni kelime keşfi yapılır.
+3. Dışa aktarılan dosyadan aylık aramalar, 12 aylık eğilim, reklam rekabeti ve üst sayfa teklif aralıkları alınır.
+4. Organik zorluk reklam rekabetinden türetilmez. Her hedef kelimenin Google organik ilk sayfası; sonuç türü, içerik kalitesi, markalar, yerel paket ve arama niyeti bakımından ayrıca incelenir.
+5. Search Console verileri geldikçe gösterim, tıklama, TO, ortalama konum ve sorgular eklenir.
+6. Aynı arama niyetini hedefleyen yazılar birleştirilir; hizmet kelimeleri hizmet sayfalarında, rehber/soru niyetleri bloglarda hedeflenir.
+
+## 6. İçerik kalite ve dönüşüm kuralları
+
+- Anahtar kelimeyi başlıkta, girişte ve uygun alt başlıklarda doğal kullan; tekrar uğruna metni bozma.
+- İçerik özgün, somut, güncel ve okuyucunun karar vermesine yardımcı olmalı.
+- Her blog ilgili hizmet sayfasına ve uygun olduğunda iletişim/WhatsApp aksiyonuna bağlantı vermeli.
+- Fiyat, ücretsiz hizmet, domain hediyesi, teslim süresi ve kampanya koşulları yalnızca işletmenin gerçekten sunabildiği şartlarla yazılmalı.
+- Her yazıda tek bir ana arama niyeti olmalı; başlık ve meta açıklaması diğer yazılardan ayrışmalı.
+- Blog sayfası ve yazı URL'leri kısa, kalıcı ve Türkçe karakter içermeyen yapıda olmalı.
+
+## 7. Henüz doğrulanmayanlar / gerekli veri
+
+- Bu dosyada gerçek aylık arama hacmi, TBM veya SEO zorluğu iddiası yoktur.
+- Google Ads Keyword Planner dışa aktarımı henüz alınmadı.
+- Search Console sorgu verileri henüz incelenmedi.
+- İstanbul'a özel sayfalar açılmadan önce fiilî hizmet alanı ve yerel rekabet doğrulanmalı.
+- Kampanya sayfası yayınlanmadan önce ücretsiz/hediyeli teklifin kapsamı, kontenjanı, süre sınırı ve yenileme koşulları işletme tarafından kesinleştirilmeli.
