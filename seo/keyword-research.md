@@ -120,3 +120,23 @@ Her içerik tek bir ana arama niyetini hedefler, okuyucuya gerçek bir cevap ver
 - Search Console sorgu verileri henüz incelenmedi.
 - İstanbul'a özel sayfalar açılmadan önce fiilî hizmet alanı ve yerel rekabet doğrulanmalı.
 - Kampanya sayfası yayınlanmadan önce ücretsiz/hediyeli teklifin kapsamı, kontenjanı, süre sınırı ve yenileme koşulları işletme tarafından kesinleştirilmeli.
+
+
+## 8. İlk organik sonuç sayfası gözlemleri — 19 Aralık 2026
+
+Bu bölüm arama sonuçlarında bulunan örnek sayfaların içerik ve teklif yaklaşımını kaydeder. Bu gözlemler arama hacmi, kesin sıralama veya pazar payı verisi değildir.
+
+| Örnek sayfa | Gözlenen yaklaşım | KODTREND için çıkarım |
+|---|---|---|
+| Hobi Ajans — https://www.hobiajans.com/web-tasarim/ | Paket/fiyat sunumu, bir yıl domain ve hosting, SEO ve blog özellikleri | Fiyat ve pakete nelerin dahil olduğu arama niyetinde önemli. KODTREND kendi gerçek kapsamını açıkça anlatmalı. |
+| Web4Medya — https://www.web4medya.com/web-tasarim | Paket fiyatları, ücretsiz domain/hosting/SSL, sahiplik ve teslim süresiyle ilgili SSS | Domainin kimin adına kaydedildiği, yenileme bedeli ve site sahipliği açıkça yanıtlanmalı. |
+| Web Tasarım Ajansı — https://www.webtasarimiajansi.com.tr/ | Fiyat aralıkları, proje türleri, teslim süreleri ve fiyat hesaplama yaklaşımı | “Web tasarım fiyatları” içeriği yalnızca genel sözlerden oluşmamalı; kapsamı belirleyen etkenler ve örnek senaryolar sunmalı. |
+
+### İçerik fırsatları
+
+1. **Web tasarım fiyatları:** Rakipler fiyat tabloları ve paketleriyle yanıt veriyor. KODTREND'in içeriği fiyatı etkileyen sayfa sayısı, özel fonksiyonlar, içerik hazırlığı, bakım ve SEO kapsamını şeffaf biçimde açıklamalı. Kesin fiyatlar işletme tarafından onaylanmadan yayınlanmamalı.
+2. **Domain hediyesi:** “Ücretsiz domain” ifadesinin yanında ilk yıl/yenileme, uzantı, kayıt sahibi ve transfer koşulları açıklanmalı.
+3. **Ücretsiz web sitesi:** Ücretsiz site oluşturucular ile profesyonel hizmet arasındaki fark; reklam gösterimi, alan adı, teknik destek, veri taşınabilirliği ve özelleştirme üzerinden tarafsızca karşılaştırılmalı.
+4. **Ajans seçimi:** Kaynak kodu ve alan adı sahipliği, sözleşme, teslim kapsamı, revizyon, bakım ve ölçülebilir SEO kurulumu gibi karar kriterleri işlenmeli.
+
+**Kaynak kontrolü:** Bu sayfalar örnek SERP/rekabet incelemesi içindir; sıralama garantisi veya tüm rakipleri kapsayan analiz olarak yorumlanmamalıdır.
