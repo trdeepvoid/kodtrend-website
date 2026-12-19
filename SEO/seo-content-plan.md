@@ -141,3 +141,11 @@ Not: Yeni URL'ler henüz oluşturulmadı; sitemap'e eklenmemelidir.
 - [ ] Kampanya domain hediyesi koşullarının (uzantı, süre, sahiplik, yenileme) işletme tarafından kesinleştirilmesi.
 
 Bu dal ana dal `main` üzerinden oluşturulmuştur. Yayına alma öncesinde PR farkı ve otomatik testler gözden geçirilmelidir.
+
+
+## GitHub ana dal durumu
+- Entegrasyon PR #3, `main` dalına squash merge edildi.
+- Birleştirme commit'i: `cd78f2ac9ee99ba7c19ad1423597279cbe44b340`.
+- Birleştirme sonrasında ana dalda SEO sayfaları, blog, teknik SEO dosyaları ve navigasyon doğrulandı.
+- Son kalite kontrolünde 17 sayfanın tamamında canonical ve tek H1 bulundu; XML site haritasında 17 URL var.
+- Canlı alan adı bu oturumdaki web erişimiyle doğrulanamadı; GitHub'a merge edilmiş olması tek başına hosting sağlayıcısına otomatik yayın yapıldığını kanıtlamaz.
