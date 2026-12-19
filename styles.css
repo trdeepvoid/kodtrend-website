@@ -47,3 +47,29 @@ p{line-height:var(--body-leading)}
   .eyebrow{letter-spacing:1.45px}
   .service-card h3,.price-card h3,.process-grid h3{font-size:16px}
 }
+
+
+/* Interaction polish: visible keyboard focus and a clearer mobile menu */
+:where(a,button):focus-visible{
+  outline:2px solid var(--gold2);
+  outline-offset:4px;
+}
+.menu-toggle{
+  cursor:pointer;
+  border-radius:3px;
+}
+.menu-toggle:focus-visible{
+  outline-offset:2px;
+}
+@media(max-width:640px){
+  .desktop-nav.open{
+    box-shadow:0 18px 28px rgba(0,0,0,.32);
+  }
+  .desktop-nav a{
+    width:fit-content;
+    padding:3px 0;
+  }
+  .desktop-nav a:focus-visible{
+    outline-offset:5px;
+  }
+}
