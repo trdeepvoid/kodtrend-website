@@ -125,3 +125,73 @@ body.intro-active{overflow:hidden}
  .hero h1.hero-title .hero-title-line{display:flex}
  .hero h1.hero-title .hero-title-line>span{display:inline-block}
 }
+
+/* Kodtrend selected work / reference gallery */
+.hero-actions .button-portfolio{background:#f5f7fa;color:var(--navy);border:1px solid #e1e6ed}
+.hero-actions .button-portfolio:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+.home-portfolio{padding-top:64px;padding-bottom:76px;background:linear-gradient(180deg,#f7f8fa 0%,#fff 100%);position:relative;overflow:hidden}
+.home-portfolio:before{content:"";position:absolute;right:-170px;top:0;width:420px;height:420px;border:1px solid rgba(39,139,145,.09);border-radius:50%;box-shadow:0 0 0 35px rgba(39,139,145,.025),0 0 0 75px rgba(39,139,145,.018);pointer-events:none}
+.portfolio-section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:35px;margin-bottom:27px;position:relative;z-index:1}
+.portfolio-section-head h2{font:800 clamp(30px,3.5vw,43px)/1.12 var(--display);letter-spacing:-.055em;color:var(--navy);margin:13px 0 10px}
+.portfolio-section-head h2 span{color:#a48653}
+.portfolio-section-head p{font-size:12px;color:var(--muted);line-height:1.7;margin:0;max-width:520px}
+.portfolio-all-link{white-space:nowrap;margin-bottom:5px}
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;position:relative;z-index:1}
+.portfolio-card{min-width:0;background:#fff;border:1px solid #e8ebf0;box-shadow:0 10px 30px rgba(16,29,53,.045);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;overflow:hidden}
+.portfolio-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(16,29,53,.1);border-color:rgba(199,166,106,.55)}
+.portfolio-image-link{display:block;position:relative;overflow:hidden;aspect-ratio:1.45;background:#e9edf2}
+.portfolio-image{width:100%;height:100%;display:block;object-fit:cover;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.portfolio-card:hover .portfolio-image{transform:scale(1.045)}
+.portfolio-image-arrow{position:absolute;right:13px;bottom:13px;width:34px;height:34px;display:grid;place-items:center;background:rgba(255,255,255,.92);color:var(--navy);border-radius:50%;font-size:17px;box-shadow:0 4px 15px #0002}
+.portfolio-card-copy{padding:17px 18px 19px}
+.portfolio-card-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:8px;letter-spacing:.13em;text-transform:uppercase;color:#a18453;font-weight:700}
+.portfolio-card h3{font:800 17px/1.25 var(--display);color:var(--navy);margin:11px 0 7px;letter-spacing:-.025em}
+.portfolio-card p{font-size:10px;line-height:1.75;color:var(--muted);margin:0;min-height:36px}
+.portfolio-service{display:block;border-top:1px solid #edf0f3;padding-top:12px;margin-top:13px;font-size:9px;color:#657187}
+.portfolio-concept{font-size:7px;letter-spacing:.08em;padding:5px 7px;border-radius:20px;background:#f5efe3;color:#8d7044;white-space:nowrap}
+.portfolio-hero-art{height:330px;position:relative;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at 55% 48%,#36516d,#101d35 72%);color:white}
+.portfolio-hero-art:before{content:"";position:absolute;inset:0;background:linear-gradient(125deg,transparent 35%,rgba(199,166,106,.15) 50%,transparent 65%)}
+.portfolio-hero-art>b{font:800 150px var(--display);letter-spacing:-.14em;z-index:1}
+.portfolio-hero-art>b span{color:var(--gold)}
+.portfolio-hero-art>small{position:absolute;bottom:25px;left:25px;font-size:8px;letter-spacing:.24em;color:#d8c59f}
+.portfolio-hero-art>i{position:absolute;top:23px;right:25px;font:700 10px var(--display);font-style:normal;color:#d8c59f}
+.portfolio-orbit{position:absolute;width:290px;height:185px;border:1px solid rgba(227,207,170,.45);border-radius:50%;transform:rotate(-34deg)}
+.portfolio-orbit.orbit-two{width:360px;height:230px;transform:rotate(35deg);border-color:rgba(255,255,255,.18)}
+.portfolio-list-section{padding-top:76px}
+.portfolio-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 25px}
+.portfolio-filter{appearance:none;border:1px solid #e1e6ed;background:#fff;color:#5e6b7f;border-radius:30px;padding:10px 15px;font:600 10px var(--sans);cursor:pointer;transition:.2s}
+.portfolio-filter:hover,.portfolio-filter.is-active{background:var(--navy);border-color:var(--navy);color:#fff}
+.portfolio-grid-full{row-gap:28px}
+.portfolio-note{display:flex;align-items:flex-start;gap:12px;max-width:750px;margin:30px 0 0;padding:14px 16px;background:#f7f8fa;border-left:2px solid var(--gold)}
+.portfolio-note>span{color:#a18453}
+.portfolio-note p{font-size:10px;line-height:1.7;color:#6d7889;margin:0}
+.portfolio-contact{background:var(--navy);color:#fff;padding-top:55px;padding-bottom:55px}
+.portfolio-contact-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}
+.portfolio-contact h2{font:800 clamp(27px,3.5vw,39px)/1.16 var(--display);letter-spacing:-.04em;margin:15px 0 0}
+.portfolio-contact .button{flex:0 0 auto}
+@media(max-width:800px){.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.portfolio-section-head{align-items:flex-start}.portfolio-hero-art{height:260px}.portfolio-hero-art>b{font-size:120px}}
+@media(max-width:600px){
+ .hero-actions .button-portfolio{margin-top:0}
+ .home-portfolio{padding-top:45px;padding-bottom:52px}
+ .portfolio-section-head{display:block;margin-bottom:21px}
+ .portfolio-section-head h2{font-size:31px}
+ .portfolio-section-head p{font-size:11px}
+ .portfolio-all-link{display:inline-flex;margin-top:15px}
+ .portfolio-grid{grid-template-columns:1fr;gap:15px}
+ .portfolio-grid-home .portfolio-card{display:grid;grid-template-columns:42% 1fr;align-items:stretch}
+ .portfolio-grid-home .portfolio-image-link{aspect-ratio:auto;min-height:150px}
+ .portfolio-grid-home .portfolio-card-copy{padding:13px 12px}
+ .portfolio-grid-home .portfolio-card h3{font-size:13px;margin:8px 0 5px}
+ .portfolio-grid-home .portfolio-card p{font-size:9px;min-height:0;line-height:1.55}
+ .portfolio-grid-home .portfolio-service{font-size:8px;margin-top:8px;padding-top:8px}
+ .portfolio-grid-home .portfolio-card-meta{font-size:7px;letter-spacing:.07em;flex-wrap:wrap}
+ .portfolio-image-arrow{width:27px;height:27px;right:8px;bottom:8px}
+ .portfolio-list-section{padding-top:52px}
+ .portfolio-filters{gap:6px;margin-bottom:18px}
+ .portfolio-filter{padding:9px 11px;font-size:9px}
+ .portfolio-hero-art{height:220px}
+ .portfolio-hero-art>b{font-size:100px}
+ .portfolio-contact-inner{display:block}
+ .portfolio-contact .button{margin-top:22px}
+}
+@media(max-width:370px){.portfolio-grid-home .portfolio-card{grid-template-columns:39% 1fr}.portfolio-grid-home .portfolio-card-copy{padding:11px 9px}.portfolio-grid-home .portfolio-card h3{font-size:11px}}
