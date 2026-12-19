@@ -103,3 +103,23 @@ Not: Yeni URL'ler henüz oluşturulmadı; sitemap'e eklenmemelidir.
 
 ## Kampanya güvenilirliği
 “Ücretsiz domain/hosting” veya “hediye” ifadesi yalnızca gerçekten sunulan kapsam için kullanılmalı. Süre, uzatma bedeli, alan adı uzantısı, hosting dönemi ve kampanya şartları görünür olmalı.
+
+
+## Uygulama durumu — 20 Aralık 2026
+- [x] Web tasarım fiyatları satış sayfası: `/web-tasarim-fiyatlari.html`
+- [x] Domain hediyeli web sitesi kampanya bilgilendirme sayfası: `/kampanyalar.html`
+- [x] Blog ana sayfası: `/blog/`
+- [x] İlk beş blog yazısı:
+  - `/blog/web-sitesi-yaptirma-maliyeti.html`
+  - `/blog/ucretsiz-web-sitesi-kurma.html`
+  - `/blog/domain-hosting-nedir.html`
+  - `/blog/domain-hediyeli-web-sitesi-kampanyasi.html`
+  - `/blog/kurumsal-web-sitesi-nasil-olmali.html`
+- [x] Ana sayfa footer bağlantıları ve kampanyalar bağlantısı güncellendi.
+- [x] Yeni URL'ler XML site haritasına eklendi (toplam 20 URL).
+- [x] Yeni sayfalara canonical URL, benzersiz title ve meta description eklendi.
+- [ ] Gerçek cihazlarda görsel/mobil test ve kırık bağlantı taraması.
+- [ ] Search Console doğrulaması ve sitemap gönderimi (yayın sonrası).
+- [ ] GA4 ve dönüşüm olayları kurulumu (yayın öncesi/sonrası ölçüm aşamasında).
+
+Önemli: Bu içerikler güvenli redesign dalına kaydedildi. Ana dal ile karşılaştırmada dalın 100 commit geride ve 24 commit ileride olduğu görüldü (diverged). Ana dala birleştirme veya yayın öncesinde ana dal değişiklikleriyle dikkatli birleştirme ve çakışma kontrolü yapılmalıdır.
