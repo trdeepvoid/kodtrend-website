@@ -310,3 +310,26 @@ body{background:#061329;color:#eef3fb}
  .footer-main{flex-wrap:wrap;justify-content:space-between}.footer-brand{width:165px;height:55px}.footer-links{order:3;width:100%;justify-content:space-between;gap:9px;flex-wrap:wrap;font-size:9px}.footer-social{gap:7px}.footer-bottom{gap:12px;font-size:8px;line-height:1.5}
 }
 @media(max-width:390px){.hero-title{font-size:39px}.portfolio-tile{height:125px}.portfolio-tile>span{font-size:9px}.portfolio-tile small{font-size:6px}.campaign-all{font-size:7px}.footer-brand{width:145px}}
+
+
+/* Accessible navigation and consistent icon strokes */
+.nav-dropdown{position:relative;color:inherit;font-size:inherit;font-weight:600}
+.nav-dropdown>summary{list-style:none;cursor:pointer;white-space:nowrap}
+.nav-dropdown>summary::-webkit-details-marker{display:none}
+.nav-dropdown>summary small{color:#e7b95f;margin-left:4px}
+.nav-dropdown[open]>summary{color:#f4cf7c}
+.nav-dropdown-menu{display:none;position:absolute;left:-15px;top:calc(100% + 15px);min-width:205px;padding:8px;border:1px solid rgba(108,164,213,.3);border-radius:10px;background:#071831;box-shadow:0 16px 35px rgba(0,0,0,.35);z-index:50}
+.nav-dropdown[open] .nav-dropdown-menu{display:grid}
+.nav-dropdown-menu a{padding:10px 12px;border-radius:6px;color:#dce7f4;font-size:10px}
+.nav-dropdown-menu a:hover{background:rgba(74,132,187,.2);color:#f5d48e}
+.headset-svg{width:16px;height:16px;display:inline-block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.cart-svg{width:14px;height:14px;display:inline-block;fill:none;stroke:#07162d;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.consult-headset .headset-svg{width:21px;height:21px}
+.campaign-buy .cart-icon{display:inline-flex}
+@media(max-width:700px){
+ .nav-dropdown{display:block;padding:13px 4px;border-bottom:1px solid rgba(140,180,220,.15)}
+ .nav-dropdown>summary{color:#e8eef7}
+ .nav-dropdown[open]>summary{color:#f2cb78}
+ .nav-dropdown-menu{position:static;min-width:0;margin-top:8px;padding:5px 0 0 12px;border:0;border-radius:0;box-shadow:none;background:transparent}
+ .nav-dropdown-menu a{display:block;padding:10px 8px;color:#b8c8dc;border-top:1px solid rgba(140,180,220,.1)}
+}
